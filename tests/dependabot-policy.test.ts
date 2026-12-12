@@ -33,7 +33,8 @@ describe("Dependabot maintenance policy", () => {
 
   it("preserves daily scans, security groups and scoped commit prefixes", () => {
     for (const section of ecosystems) {
-      expect(section).toContain("interval: daily")
+      expect(section).toContain("interval: cron")
+      expect(section).toContain('cronjob: "4 9 * * *"')
       expect(section).toMatch(
         /security:\s+applies-to: security-updates\s+patterns:\s+- "\*"/
       )
