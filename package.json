@@ -57,12 +57,12 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/dataroadinc/dr-ts-rdf-loader.git"
+        "url": "git+https://github.com/legra-ai/dr-ts-rdf-loader.git"
     },
     "bugs": {
-        "url": "https://github.com/dataroadinc/dr-ts-rdf-loader/issues"
+        "url": "https://github.com/legra-ai/dr-ts-rdf-loader/issues"
     },
-    "homepage": "https://github.com/dataroadinc/dr-ts-rdf-loader#readme",
+    "homepage": "https://github.com/legra-ai/dr-ts-rdf-loader#readme",
     "dependencies": {
         "@rdfjs/formats-common": "^3.1.0",
         "@rdfjs/serializer-rdfjs": "^0.1.3",
